@@ -21,7 +21,7 @@ serde_json = "1"
 thiserror = "2"
 regex = "1"
 # FS watching for the warm daemon (Phase 6, ADR-E007). Same version the legacy crate already vendors.
-notify = "8.2.0"
+notify = "9.0.0"
 
 [profile.release]
 opt-level = 3
